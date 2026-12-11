@@ -18,7 +18,7 @@ def button_click():
 
 def reset():
     label.config(text='текст',
-fg='white')
+                fg='white')
     window.config(bg='black')
     print('сброс выполнен')
 
@@ -26,8 +26,8 @@ def randomize():
     num = random.randint(1,120)
     color = random.choice(["black","white","blue","red","yellow","green","purple"])
     text_color = "black" if color in ["white","yellow"] else "white"
-label.config(text=str(num),
-fg=text_color)
+    label.config(text=str(num),
+    fg=text_color)
     window.config(bg=color)
     print(f"число:{num},цвет:{color}")
 
@@ -41,8 +41,9 @@ btn2 = tk.Button(btn_Frame,
                 text='рандомайзер',command=randomize)
 btn2.pack(side='left',padx=10)
 
-btn3 = tk.Button(btn_frame,
-text="сброс",command=reset)
-btn3.pack(side='left', padx=10)
+btn3 = tk.Button(btn_Frame,
+                text="сброс",
+                command=reset)
+btn3.pack(side='left',padx=10)
 
 window.mainloop()
